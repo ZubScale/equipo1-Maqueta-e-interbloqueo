@@ -15,7 +15,8 @@ Este equipo **no identifica usuarios**: la autorización es simulada con una cla
 | `hardware.py` | GPIO real (Raspberry) y GPIO simulado (PC) |
 | `audio.py` | Sonidos por la bocina USB con `aplay` |
 | `config.py` | Pines, ángulos, claves y tiempos (todo lo calibrable) |
-| `test_interbloqueo.py` | 22 pruebas automáticas sin hardware |
+| `test_interbloqueo.py` | 33 pruebas automáticas sin hardware |
+| `test_config.py` | 9 pruebas de la validación de `config.py` |
 | `sounds/` | `exito.wav`, `error.wav`, `fallo.wav` (los mismos del proyecto) |
 | `docs/diagrama_estados.md` | Máquinas de estado (puerta, sistema y botones) |
 | `docs/plan_pruebas.md` | Casos de prueba para la demostración |
