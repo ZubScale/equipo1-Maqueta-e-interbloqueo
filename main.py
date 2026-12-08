@@ -87,8 +87,8 @@ def ejecutar(linea, sistema, teclado, hw, simulado):
     elif comando == "pir":
         if not simulado:
             print("En la Raspberry el PIR es el sensor real; 'pir' solo funciona con --simulado.")
-        elif args and args[0] in ("1", "0", "on", "off", "si", "no"):
-            hw.pir = args[0] in ("1", "on", "si")
+        elif args and args[0].lower() in ("1", "0", "on", "off", "si", "sí", "no"):
+            hw.pir = args[0].lower() in ("1", "on", "si", "sí")
         else:
             print("Uso: pir 1|0")
     else:
