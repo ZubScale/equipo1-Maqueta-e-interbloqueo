@@ -104,6 +104,10 @@ class HardwareReal:
 
     def limpiar(self):
         self._detener.set()
+        # Esperar a que el hilo de botones termine su vuelta: si sigue leyendo
+        # pines después de GPIO.cleanup(), lanza RuntimeError al salir.
+        if self._hilo_botones is not None:
+            self._hilo_botones.join(timeout=1)
         for pwm in self._pwm.values():
             pwm.stop()
         self.buzzer(False)
