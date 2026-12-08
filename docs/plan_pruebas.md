@@ -7,7 +7,7 @@
 - [ ] Maqueta armada según la tabla de conexiones del `README.md` (GND de la fuente de servos unido al de la Raspberry).
 - [ ] Puerto serie desactivado (botones 1 y 2 en GPIO 14/15).
 - [ ] `python3 audio.py exito` suena en la bocina USB.
-- [ ] `python3 -m unittest -v test_interbloqueo` → 22 pruebas OK.
+- [ ] `python3 -m unittest -v test_interbloqueo test_config` → 42 pruebas OK (33 de interbloqueo y 9 de configuración).
 - [ ] `python3 main.py` arranca y ambas puertas van a 0°.
 - [ ] Antecámara vacía y PIR en reposo antes de cada prueba.
 

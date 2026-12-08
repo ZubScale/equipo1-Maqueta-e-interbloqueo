@@ -72,7 +72,7 @@ Si la bocina no se llama “Jabra”, cambia `AUDIO_TARJETA` en `config.py` por 
 ```bash
 python3 main.py              # en la Raspberry, con la maqueta conectada
 python3 main.py --simulado   # en cualquier PC, sin hardware
-python3 -m unittest -v test_interbloqueo   # pruebas automáticas
+python3 -m unittest -v test_interbloqueo test_config   # pruebas automáticas (42)
 ```
 
 Al arrancar, las dos puertas se llevan a **0°** (su estado inicial es desconocido hasta hacerlo).
