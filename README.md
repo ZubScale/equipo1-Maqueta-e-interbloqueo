@@ -20,6 +20,7 @@ Este equipo **no identifica usuarios**: la autorización es simulada con una cla
 | `sounds/` | `exito.wav`, `error.wav`, `fallo.wav` (los mismos del proyecto) |
 | `docs/diagrama_estados.md` | Máquinas de estado (puerta, sistema y botones) |
 | `docs/plan_pruebas.md` | Casos de prueba para la demostración |
+| `docs/validacion_equipos.md` | Organización, pruebas y validación con los otros equipos |
 
 ## Conexiones
 
